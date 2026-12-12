@@ -1,0 +1,48 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# Mobile files
+*.orig
+
+# built / generated directories
+build/
+app/build/
+.gradle/
+.kotlin/
+captures/
+.cxx/
+
+# Local configuration file (contains SDK location etc.)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/navEditor.xml
+.idea/**/compiler.xml
+*.iml
+*.ipr
+*.iws
+
+# Keystore and signing files
+*.jks
+*.keystore
+keystore.properties
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
